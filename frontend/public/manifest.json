@@ -1,0 +1,9 @@
+{
+  "name": "AI农作物病虫害问诊",
+  "short_name": "作物问诊",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0fdf4",
+  "theme_color": "#16a34a",
+  "icons": []
+}

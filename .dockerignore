@@ -1,0 +1,13 @@
+node_modules
+__pycache__
+*.pyc
+.env
+uploads/*
+!uploads/.gitkeep
+frontend/node_modules
+frontend/dist
+backend/models/cache/*
+.git
+.claude
+*.pptx
+*.zip
